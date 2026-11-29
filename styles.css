@@ -65,8 +65,10 @@ header { display: flex; align-items: center; justify-content: space-between; gap
 /* Content sections */
 .section { padding: clamp(48px, 7vw, 100px) var(--gutter); max-width: calc(var(--page-width) + 2 * var(--gutter)); margin: 0 auto; overflow-wrap: anywhere; }
 .home-page .section + .section { border-top: 1px solid var(--rock-border); }
-.section h2 { margin: 0 0 30px; font-size: clamp(30px, 4.1vw, 54px); line-height: 1.1; letter-spacing: -.04em; font-weight: 700; color: var(--rock-text); }
-.section h2::before { content: ''; display: block; width: 35px; height: 3px; background: var(--rock-accent); margin-bottom: 18px; }
+.home-page .section h2,
+.legal-page .section h1 { margin: 0 0 30px; font-size: clamp(30px, 4.1vw, 54px); line-height: 1.1; letter-spacing: -.04em; font-weight: 700; color: var(--rock-text); }
+.home-page .section h2::before,
+.legal-page .section h1::before { content: ''; display: block; width: 35px; height: 3px; background: var(--rock-accent); margin-bottom: 18px; }
 .section > p { max-width: 850px; color: var(--rock-muted); font-size: clamp(16px, 1.45vw, 19px); }
 .members { padding: 20px 0 0; color: var(--rock-muted); }
 .members strong { color: var(--rock-text); }
@@ -188,7 +190,7 @@ footer { text-align: center; background: #101010; border-top: 1px solid var(--ro
 .spotify-disable:not([hidden]) { margin-top: 16px; }
 .spotify-consent [hidden] { display: none !important; }
 .legal-page .section { max-width: 1000px; }
-.legal-page .section h3 { margin-top: 2rem; color: var(--rock-text); }
+.legal-page .section h2 { font-size: 1.17em; margin: 2rem 0 1em; color: var(--rock-text); }
 .legal-page .section p, .legal-page .section li { color: var(--rock-muted); font-size: 1rem; }
 .legal-page .section a { text-decoration: underline; text-underline-offset: 3px; }
 
